@@ -1,0 +1,84 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+.venv/
+env/
+venv/
+ENV/
+
+# Poetry
+# Note: Keep poetry.lock committed for reproducible application builds!
+poetry.toml
+
+# Database & Migrations (SQLModel / SQLAlchemy / Alembic)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+# Uncomment below if you don't track Alembic versions in Git (usually you SHOULD track them)
+# alembic/versions/*.py
+
+# Testing & Linters (Pytest, Coverage, Ruff, Mypy)
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Docker
+# Keep Dockerfile and docker-compose.yml tracked, ignore local overrides/volumes
+docker-compose.override.yml
+.docker/
+postgres_data/
+pgdata/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+logs/
